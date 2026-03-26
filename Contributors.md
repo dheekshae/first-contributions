@@ -1634,6 +1634,7 @@ Rithvik
 - [fistAttempt](https://github.com/nikhiltumma/first-contributions)
 - [fligbix](https://github.com/Fligbix)
 - [fovisio](https://github.com/fovisio)
+- [Dheeksha E](https://github.com/dheekshae)
 - [fusionAMAN](https://github.com/fusionAMAN)
 - [fuutot](https://github.com/fuutot)
 - [gatura](https://github.com/gatura-source)
